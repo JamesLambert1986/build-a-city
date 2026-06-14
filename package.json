@@ -1,0 +1,8 @@
+{  "name": "build-a-city",
+  "scripts": {
+    "serve": "serve"
+  },
+  "dependencies": {
+    "serve": "^14.2.6"
+  }
+}

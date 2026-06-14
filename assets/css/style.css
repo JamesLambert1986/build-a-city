@@ -1,0 +1,38 @@
+
+body.homepage {
+
+  display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+  text-align: center;
+  font-size: 4em;
+
+  font-family: 'Times New Roman', Times, serif;
+}
+
+a {
+  place-self: center;
+  margin: auto;
+  font-size: 4em;
+
+  background: lightgray;
+  border: 1px solid black;
+  text-decoration: none;
+  color: black;
+  text-align: center;
+}
+
+a:hover {
+  opacity: 0.5;
+}
+
+input {
+  padding: 1em;
+}
